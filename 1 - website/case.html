@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Case — SIBEVISUALS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400..800&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-case">
+  <a class="skip" href="#main" data-i18n="skip">Naar de inhoud</a>
+
+  <header class="nav" id="top">
+    <a class="nav__brand" href="index.html">SIBEVISUALS</a>
+    <nav class="nav__links" aria-label="Hoofdmenu">
+      <a href="index.html#werk" data-i18n="nav.work">Werk</a>
+      <a href="index.html#cases" data-i18n="nav.cases">Cases</a>
+      <a href="index.html#over" data-i18n="nav.about">Over</a>
+      <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Taal / Language">
+      <button type="button" data-lang="nl" aria-pressed="true">NL</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <figure class="cs-hero">
+      <img id="cs-hero" src="" alt="" width="1800" height="1200">
+    </figure>
+
+    <section class="cs-intro" aria-labelledby="cs-title">
+      <div class="cs-intro__text">
+        <a class="cs-back" href="index.html#cases" data-i18n="case.back">Alle cases</a>
+        <h1 class="display cs-title" id="cs-title"></h1>
+        <p class="cs-lead" id="cs-lead"></p>
+        <dl class="cs-facts">
+          <div><dt data-i18n="case.service">Dienst</dt><dd id="cs-service"></dd></div>
+          <div><dt data-i18n="case.sector">Sector</dt><dd id="cs-sector"></dd></div>
+        </dl>
+      </div>
+      <div class="cs-intro__video">
+        <video id="cs-video" controls playsinline preload="metadata"></video>
+      </div>
+    </section>
+
+    <section class="cs-photos" aria-labelledby="cs-photos-title">
+      <h2 class="sr-only" id="cs-photos-title" data-i18n="case.photos">Foto's</h2>
+      <ul class="cs-grid" id="cs-grid"></ul>
+    </section>
+
+    <section class="cs-more" aria-labelledby="cs-more-title">
+      <h2 class="display section-title" id="cs-more-title" data-i18n="case.more">Meer cases</h2>
+      <ul class="cases__track cs-more__track" id="cs-more"></ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>SIBEVISUALS © <span id="year">2025</span></span>
+    <a href="#top" data-i18n="foot.top">Naar boven</a>
+    <span data-i18n="foot.place">België</span>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/case.js" defer></script>
+</body>
+</html>

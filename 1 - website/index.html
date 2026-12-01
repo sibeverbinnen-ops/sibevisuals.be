@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIBEVISUALS — Creative director</title>
+  <meta name="description" content="SIBEVISUALS helpt bedrijven en merken online zichtbaarder te worden met professionele foto- en videocontent die past bij hun brand.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400..800&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-home">
+  <a class="skip" href="#main" data-i18n="skip">Naar de inhoud</a>
+
+  <header class="nav" id="top">
+    <a class="nav__brand" href="#top">SIBEVISUALS</a>
+    <nav class="nav__links" aria-label="Hoofdmenu">
+      <a href="#werk" data-i18n="nav.work">Werk</a>
+      <a href="#cases" data-i18n="nav.cases">Cases</a>
+      <a href="#over" data-i18n="nav.about">Over</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Taal / Language">
+      <button type="button" data-lang="nl" aria-pressed="true">NL</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <video class="hero__video" src="assets/video/hero.mp4?v=4" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="hero__copy">
+        <p class="hero__kicker" data-i18n="hero.k1">Branding, strategie &amp; content</p>
+        <h1 id="hero-title" class="display hero__title" data-i18n-html="hero.title">Strong brand.<br>Strong visuals.</h1>
+        <a class="link-line hero__cta" href="#werk" data-i18n="hero.cta">Bekijk het werk</a>
+      </div>
+      <div class="hero__foot">
+        <span>EST. 2025</span>
+        <button type="button" class="hero__sound" aria-pressed="false" data-i18n="hero.sound">Geluid aan</button>
+      </div>
+    </section>
+
+    <!-- WORK: every video, filterable -->
+    <section class="work" id="werk" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title" class="display section-title" data-i18n="work.title">Werk</h2>
+        <div class="tabs" role="group" aria-label="Filter op" data-i18n-label="work.filter"></div>
+      </div>
+      <ul class="work__grid" id="work-grid"></ul>
+    </section>
+
+    <!-- CASES -->
+    <section class="cases" id="cases" aria-labelledby="cases-title">
+      <div class="section-head">
+        <div>
+          <h2 id="cases-title" class="display section-title" data-i18n="cases.title">Cases</h2>
+          <p class="section-intro" data-i18n="cases.intro">Een kijk achter de film: het verhaal, de video en de foto's van één merk samen.</p>
+        </div>
+        <div class="arrows">
+          <button type="button" class="arrow" data-dir="-1" aria-label="Vorige cases" data-i18n-label="cases.prev">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <button type="button" class="arrow" data-dir="1" aria-label="Volgende cases" data-i18n-label="cases.next">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+        </div>
+      </div>
+      <ul class="cases__track" id="cases-track"></ul>
+    </section>
+
+    <!-- CLIENTS -->
+    <section class="clients" aria-labelledby="clients-title">
+      <h2 id="clients-title" class="clients__title" data-i18n="clients.title">Merken waarmee ik werkte</h2>
+      <div class="marquee">
+        <ul class="marquee__row">
+          <li><img src="assets/img/logos/druka-white.png" alt="Druka" width="270" height="76"></li>
+          <li><img src="assets/img/logos/esenzo-white.png" alt="Esenzo" width="299" height="148" class="tall"></li>
+          <li><img src="assets/img/logos/getaway-white.png" alt="Getaway Short Stay" width="1219" height="487"></li>
+          <li><img src="assets/img/logos/kaffee-kadett-white.png" alt="Kaffee Kadett" width="365" height="268" class="tall"></li>
+          <li><img src="assets/img/logos/syntra-white.png" alt="Syntra Antwerpen - Vlaams-Brabant" width="900" height="382"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="over" aria-labelledby="about-title">
+      <h2 id="about-title" class="display section-title about__title" data-i18n="about.title">Over</h2>
+
+      <figure class="about__portrait">
+        <img src="assets/img/sibe-1.jpg" width="1068" height="1600" loading="lazy"
+             alt="Sibe met een camera-gimbal op straat" data-i18n-alt="about.alt">
+      </figure>
+
+      <div class="about__body">
+        <div class="about__block">
+          <h3 class="about__h" data-i18n="about.meTitle">Over mij</h3>
+          <p class="about__lead" data-i18n="about.me1"></p>
+          <p data-i18n="about.me2"></p>
+        </div>
+        <div class="about__block">
+          <h3 class="about__h" data-i18n="about.coTitle">Over SIBEVISUALS</h3>
+          <p data-i18n="about.co1"></p>
+          <p data-i18n="about.co2"></p>
+          <p data-i18n="about.co3"></p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <p class="contact__kicker" data-i18n="contact.kicker">Klaar om gezien te worden?</p>
+      <h2 id="contact-title" class="display contact__title">
+        <a href="https://calendly.com/sibe-verbinnen/30min" target="_blank" rel="noopener" class="contact__book">
+          <span data-i18n-html="contact.title">Boek een<br>call</span>
+          <span class="sr-only" data-i18n="newtab">(opent in een nieuw venster)</span>
+        </a>
+      </h2>
+      <p class="contact__note" data-i18n="contact.note">Een gratis kennismaking van 30 minuten. Kies zelf een moment dat jou past.</p>
+      <dl class="contact__lines">
+        <div><dt data-i18n="contact.mail">Mail</dt><dd><a href="mailto:sibe.verbinnen@gmail.com">sibe.verbinnen@gmail.com</a></dd></div>
+        <div><dt data-i18n="contact.tel">Telefoon</dt><dd><a href="tel:+32495632894">+32 495 63 28 94</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/sibevisuals_/" target="_blank" rel="noopener">@sibevisuals_</a></dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>SIBEVISUALS © <span id="year">2025</span></span>
+    <a href="#top" data-i18n="foot.top">Naar boven</a>
+    <span data-i18n="foot.place">België</span>
+  </footer>
+
+  <dialog class="player" id="player" aria-label="Video">
+    <button type="button" class="player__close" data-i18n="close">Sluiten</button>
+    <div class="player__media"></div>
+    <p class="player__caption"></p>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>
